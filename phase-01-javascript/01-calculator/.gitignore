@@ -1,0 +1,4 @@
+# Create this in the fullstack-sprint root folder
+node_modules/
+.env
+.DS_Store
